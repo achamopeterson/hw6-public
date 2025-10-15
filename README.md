@@ -36,4 +36,4 @@ Implement the `logTransactions` function such that the transactions list is simp
 
 ![An example screenshot of 2 transactions logged to the console.](_figures/step4_transactions_example.png)
 
-**Hint:** Seeing all 0's in your transaction history, even though you are *sure* you checked out with some items? In Step 2, be sure that you are assigning cart to a new object when checking out! Otherwise, all your transactions will point towards the same cart. Re-visiting the JS5 lecture may be helpful in your understanding.
+**Hint:** Seeing all 0's in your transaction history, even though you are *sure* you checked out with some items? In Step 2, be sure that you are assigning cart to a new object when checking out! Otherwise, all your transactions will point towards the same cart. Re-visiting the JS4 and/or JS5 lecture may be helpful in your understanding. You could put a deep copy of the cart into the transaction log instead -- see JS6 lecture.
